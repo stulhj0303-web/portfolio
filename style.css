@@ -1,0 +1,178 @@
+/* ===========================
+   Custom Styles for Portfolio
+   =========================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* ---------- Fade-in on scroll ---------- */
+.fade-section {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Card hover ---------- */
+.card-hover {
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px -12px rgba(67, 48, 30, 0.18);
+  border-color: #9c6b3e;
+}
+
+/* ---------- Tech stack badges ---------- */
+.stack-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  background: #ffffff;
+  border: 1px solid #ece0c8;
+  border-radius: 1.25rem;
+  padding: 1.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #5e3f25;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.stack-badge:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 16px 28px -14px rgba(67, 48, 30, 0.22);
+  border-color: #9c6b3e;
+  background-color: #fbf8f2;
+}
+
+/* ---------- Project cards ---------- */
+.project-card {
+  background: #ffffff;
+  border: 1px solid #ece0c8;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 36px -16px rgba(67, 48, 30, 0.22);
+  border-color: #9c6b3e;
+}
+
+.tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #7c5430;
+  background: #f6efe7;
+  border: 1px solid #e9d8c3;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+}
+
+.github-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+  width: fit-content;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fbf8f2;
+  background: #5e3f25;
+  padding: 0.55rem 1.1rem;
+  border-radius: 9999px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.github-btn:hover {
+  background-color: #43301e;
+  transform: translateY(-2px);
+}
+
+/* ---------- Contact buttons ---------- */
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: rgba(251, 248, 242, 0.08);
+  border: 1px solid rgba(251, 248, 242, 0.25);
+  color: #fbf8f2;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.75rem 1.4rem;
+  border-radius: 9999px;
+  transition: background-color 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: #fbf8f2;
+  color: #43301e;
+  border-color: #fbf8f2;
+  transform: translateY(-3px);
+}
+
+/* ---------- Mobile nav links ---------- */
+.mobile-link {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ece0c8;
+  transition: color 0.25s ease;
+}
+
+.mobile-link:hover {
+  color: #9c6b3e;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .fade-section,
+  .fade-card,
+  .card-hover,
+  .stack-badge,
+  .project-card,
+  .github-btn,
+  .contact-btn {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* ---------- Scrollbar (optional, subtle) ---------- */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #fbf8f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #ddccaa;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a679;
+}
